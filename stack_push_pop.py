@@ -1,6 +1,6 @@
-def push():
+def push(n):
     stack = []
-    for i in range(5):
+    for i in range(n+1):
         stack.append(i)
         print(f"Pushed {i}, Stack: {stack}")
     return stack
@@ -16,7 +16,9 @@ def pop(stack):
 
 # Example usage
 if __name__ == "__main__":
-    stack = push()
-    for _ in range(5):
+    n=input("Enter the number of elements to push onto the stack: ")
+    n=int(n)
+    stack = push(n)
+    for _ in range(n):
         popped_value = pop(stack)
         print(f"Popped {popped_value}, Stack: {stack}")
